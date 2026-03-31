@@ -2,7 +2,7 @@
 
 # Hi – I'm Utkarsh 👋  
 **Final-year B.Tech IT (KIET)** • **SDE Intern @ PGAGI**  
-Full-Stack Developer — React · Next.js · Node.js · Express · TypeScript · Python · FastAPI · ML
+Full-Stack Engineer building **AI Systems & Semantic Pipelines** — React · Next.js · Node.js · TypeScript · Python · FastAPI
 
 <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" alt="coding gif" width="700"/>
 
@@ -17,21 +17,22 @@ Full-Stack Developer — React · Next.js · Node.js · Express · TypeScript ·
 ## 🔭 Current Work (PGAGI — SDE Intern)
 **September 2025 – Present**
 
-I am currently working as a **Software Development Engineer Intern at PGAGI**, contributing across **client projects, internal company tools, and the Toingg SaaS product**.
+Working as a **Software Development Engineer Intern at PGAGI**, contributing across **client projects, internal tools, and the Toingg SaaS platform**.
 
 ### What I actually do:
-- Deliver **client-facing projects** using **React, Next.js, TypeScript, Node.js, Express**, consistently meeting deadlines and requirements.
-- Build and maintain **internal tools** used by **Marketing and HR teams**, improving operational workflows.
-- Work on the **Toingg SaaS product**, contributing to **core product features**, redesigning key user flows, and improving the overall platform experience.
-- Develop backend services using **Node.js, Express, Python, and FastAPI**, integrating APIs and business logic.
-- Take **end-to-end ownership** of features with strong focus on **code quality, testing, performance, and polish**.
-- Collaborate closely with the product and engineering team while shipping **production-ready features**.
+- Build and ship **full-stack features** using React, Next.js, TypeScript, Node.js, and Express in production environments  
+- Develop backend services using **Node.js and FastAPI**, handling APIs, business logic, and system integrations  
+- Work on **Toingg SaaS product**, improving core features, user flows, and overall product reliability  
+- Contribute to **AI-driven workflows**, integrating intelligent features into real applications  
+- Take **end-to-end ownership** — from understanding requirements to deployment and iteration  
+- Focus on **performance, maintainability, and production-grade engineering practices**  
 
 ### Previous Experience
 **Front-End Intern — Healthy Enough (May 2025 – August 2025)**
-- Refactored React architecture using Tailwind CSS and lazy loading.
-- Automated CI/CD pipelines for faster and more reliable deployments.
-- Improved SEO and performance metrics through Lighthouse optimizations.
+- Built and refactored React components with focus on modularity and maintainability  
+- Improved performance using lazy loading and optimized rendering  
+- Contributed to CI/CD workflows and deployment automation  
+- Improved SEO and Lighthouse scores through frontend optimizations  
 
 ---
 
@@ -46,51 +47,76 @@ I am currently working as a **Software Development Engineer Intern at PGAGI**, c
 ### 🔹 MeetPro  
 - **Live:** https://meetpro-siser-pratap.vercel.app/  
 - **GitHub:** https://github.com/Darwingamer01/meetPro  
-Real-time collaboration platform with **chat, video conferencing, and file sharing** using **WebSockets, Socket.io, Docker, and CI/CD**.
+
+Real-time collaboration platform with **chat, video conferencing, and file sharing**, built using WebSockets and designed to handle real-time communication and concurrency.
 
 ---
 
 ### 🔹 Plagiarism Similarity Detection  
 - **Live:** https://www.plagiarism-detector.in/  
 - **GitHub:** https://github.com/Darwingamer01/Plagiarism-Similarity-Detection-  
-AI-based plagiarism detection system using **semantic embeddings, FAISS vector search, and NLP**, optimized for contextual similarity detection.
+
+AI-powered plagiarism detection system built on **semantic embeddings and vector similarity search**.
+
+- Designed pipeline: **text extraction → chunking → embeddings → FAISS vector search**  
+- Used **Sentence Transformers (all-MiniLM-L6-v2)** for semantic representation  
+- Implemented **cosine similarity with weighted scoring** to reduce false positives  
+- Added contextual analysis using **DistilBERT (sentiment), KeyBERT (keywords), DistilBART (summarization)**  
+- Built production-ready backend using **FastAPI + Node.js**, deployed via Docker  
+
+👉 Focus: **semantic understanding over keyword matching**
 
 ---
 
 ### 🔹 Libro — Personal Library Reimagined  
 - **GitHub:** https://github.com/Darwingamer01/libro-book-management-  
-A modern **full-stack book management system** with secure authentication and immersive UI.
+
+Full-stack book management system with authentication, structured data handling, and clean UI.
 
 ---
 
 ### 🔹 Restaurant MERN  
 - **GitHub:** https://github.com/Darwingamer01/Restaurant-MERN  
-MERN stack restaurant management system with reservations, menu handling, and order tracking.
+
+Full-stack MERN application handling reservations, menus, and order management.
 
 ---
 
 ### 🔹 Cafe Management System  
 - **GitHub:** https://github.com/Darwingamer01/Cafe-Management-System  
-Java-based system using **JSP, Servlets, JDBC, and MySQL** for order and inventory management.
+
+Java-based system using JSP, Servlets, JDBC, and MySQL for order and inventory workflows.
 
 ---
 
 ### 🔹 IntelAI  
 - **GitHub:** https://github.com/Darwingamer01/intelai  
-AI-powered text analysis and summarization platform built using **Flask and OpenAI API**.
 
-> 🔗 All repositories include setup instructions and screenshots. Check pinned repos for quick demos.
+AI-powered text analysis and summarization platform integrating LLM-based workflows.
+
+---
+
+> 🔗 All repositories include setup instructions and demos. Check pinned repos for quick access.
 
 ---
 
 ## 🛠️ Tech & Tools
 
 **Languages:** Python · C · C++ · JavaScript · TypeScript · SQL · HTML5 · CSS3 · Bash  
-**Frameworks & Libraries:** React · Next.js · Node.js · Express · FastAPI · TailwindCSS · Bootstrap · Vite  
-**Data & ML:** FAISS · Semantic Embeddings · Text Similarity · NLP  
-**Databases & APIs:** PostgreSQL · MongoDB · Redis · REST APIs · WebSockets · Socket.io  
-**DevOps / Cloud:** Docker · Git · GitHub Actions · CI/CD · Vercel · Render  
-**Testing & Practices:** Jest · Cypress · Unit & Integration Testing · Responsive Design · Agile  
+
+**Frameworks & Libraries:** React · Next.js · Node.js · Express · FastAPI · TailwindCSS · Vite  
+
+**AI / ML:**  
+FAISS · Sentence Transformers · Semantic Embeddings · NLP · Text Similarity · Hugging Face Transformers  
+
+**Databases & Systems:**  
+PostgreSQL · MongoDB · Redis · REST APIs · WebSockets · Socket.io  
+
+**DevOps / Cloud:**  
+Docker · Git · GitHub Actions · CI/CD · Vercel · Render  
+
+**Testing & Practices:**  
+Jest · Cypress · Unit & Integration Testing · Responsive Design · Agile  
 
 ---
 
@@ -105,12 +131,12 @@ AI-powered text analysis and summarization platform built using **Flask and Open
 
 ## 🎓 Education
 **KIET Group of Institutions, Ghaziabad** (2022 – 2026)  
-B.Tech in Information Technology
+B.Tech in Information Technology  
 
 ---
 
 ## 📄 Resume
-👉 https://drive.google.com/file/d/1SJONlsHaYGABkeE_mkCf9Zozcft9bW88/view?usp=sharing
+👉 https://drive.google.com/file/d/1UVkyYzbZ1FKyOnvkDgKmLX_8Xr642EG6/view?usp=sharing
 
 ---
 
@@ -120,9 +146,9 @@ B.Tech in Information Technology
 - **LeetCode:** https://leetcode.com/u/choudhary_2611/  
 - **Email:** utkarsh11980@gmail.com  
 - **Phone:** +91 9266962003  
-- **Linktree:** https://linktr.ee/UtkarshChoudhary  
+- **Portfolio:** https://www.utkarsh-choudhary.com/  
 
 ---
 
 ## 🎯 Want a Walkthrough?
-If you want a demo or deep dive into any project or architecture decision, feel free to DM or email me.
+If you want a demo or deep dive into system design, AI pipeline decisions, or architecture trade-offs, feel free to reach out.
