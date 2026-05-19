@@ -306,6 +306,30 @@ Interests in AI systems, NLP, semantic retrieval, and scalable backend architect
 
 ---
 
+## Delhi Public School, Ghaziabad
+
+### Class XII  
+2021
+
+Science (PCM) with Computer Science
+
+Score: 90.2%
+
+Built strong foundations in analytical thinking, mathematics, and problem solving.
+
+---
+
+## Delhi Public School, Ghaziabad
+
+### Class X  
+2019
+
+Score: 90.1%
+
+Actively participated in leadership and community initiatives as Vice President of Swachhgrah.
+
+---
+
 # 📄 Resume
 
 [https://www.utkarsh-choudhary.com/resume.pdf](https://drive.google.com/file/d/1gJyIe4TrMntK-bP6pgVpZyACKBOSbktu/view?usp=sharing)
