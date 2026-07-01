@@ -1,15 +1,12 @@
 <div align="center">
 
-# Hi, I'm Utkarsh 👋
+# Hi, I'm Utkarsh Choudhary 👋
 
-### AI Systems Engineer building NLP, Semantic Retrieval, and Multimodal Applications
+### Research Fellow @ CVIT, IIIT Hyderabad
 
-Final-year B.Tech IT Student @ KIET Group of Institutions  
-Software Developer Intern @ PGAGI  
+### Computer Vision • Multimodal AI • LLMs • VLMs
 
-Python · FastAPI · React · Next.js · TypeScript · NLP · FAISS · LLMs
-
-<img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="700" alt="coding gif"/>
+<img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="700"/>
 
 </div>
 
@@ -17,358 +14,345 @@ Python · FastAPI · React · Next.js · TypeScript · NLP · FAISS · LLMs
 
 <div align="center">
 
-![GitHub followers](https://img.shields.io/github/followers/Darwingamer01?label=Follow&style=social)
+![GitHub followers](https://img.shields.io/github/followers/Darwingamer01?label=Followers&style=social)
 ![GitHub stars](https://img.shields.io/github/stars/Darwingamer01?style=social)
-![Profile views](https://komarev.com/ghpvc/?username=Darwingamer01&label=Profile%20views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=Darwingamer01&label=Profile+Views&color=0e75b6)
 
 </div>
 
 ---
 
-# 🚀 About Me
+## Profile Summary
 
-I'm a final-year B.Tech Information Technology student based in India with hands-on experience building AI integrated applications, scalable backend systems, and production software.
+<div align="center">
 
-Currently working as a Software Developer Intern at PGAGI, contributing across consulting projects, backend services, AI driven workflows, and the Toingg SaaS platform.
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Darwingamer01&theme=tokyonight"/>
 
-My interests lie at the intersection of:
+</div>
 
-- Natural Language Processing
-- Semantic Retrieval Systems
+---
+
+# About
+
+I'm a Research Fellow at **CVIT, IIIT Hyderabad**, working on **Computer Vision, Vision-Language Models (VLMs), Large Language Models (LLMs), Multimodal AI, and AI Systems**.
+
+My work combines AI research with software engineering, focusing on scalable machine learning systems, AI infrastructure, Retrieval-Augmented Generation (RAG), semantic retrieval, and production-ready intelligent applications.
+
+Previously, I worked as a Software Developer Intern at **PGAGI**, building AI-powered products, and as a Front-End Intern at **Healthy Enough**, improving production web applications.
+
+---
+
+# Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nextjs,nodejs,fastapi,docker,postgres,mongodb,redis,git,github,linux"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Qdrant-EF5B25?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Weaviate-00C7B7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/vLLM-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge"/>
+
+</p>
+
+---
+
+# Current Focus
+
+- 🔬 Computer Vision
+- 🧠 Vision-Language Models (VLMs)
+- 🤖 Large Language Models (LLMs)
+- 🖼️ Multimodal AI
+- 📚 Deep Learning
+- ⚡ AI Systems
+- 🚀 AI Infrastructure
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 📊 Information Retrieval & Semantic Search
+
+---
+
+# Research Experience
+
+## Research Fellow — CVIT, IIIT Hyderabad
+
+**June 2026 – Present**
+
+Working under **Prof. C. V. Jawahar** on research in Computer Vision, Multimodal AI, and AI Systems.
+
+### Research Areas
+
+- Computer Vision
+
+- Deep Learning
+
+- Vision-Language Models
+
 - Large Language Models
-- Multimodal AI
-- Distributed Systems
-- Scalable Backend Infrastructure
 
-I enjoy building systems that are maintainable, scalable, and engineered for long-term reliability rather than short-term fixes.
+- Multimodal Learning
 
----
+- AI Systems
 
-# 🔭 Current Work — PGAGI (Software Developer Intern)
+### Current Work
 
-### September 2025 – Present
+- Developing and evaluating deep learning models for real-world AI applications
 
-Working across consulting projects and the Toingg SaaS platform on backend systems, AI integrated workflows, and scalable production applications.
+- Building research pipelines for multimodal learning and RAG systems
 
-### Current Responsibilities
+- Benchmarking and evaluating LLMs and VLMs
 
-- Build and ship scalable backend services and AI integrated application features
-- Develop APIs and production services using Node.js, Express, Python, and FastAPI
-- Contribute to retrieval pipelines, AI assisted workflows, and intelligent application features
-- Work on full-stack systems involving React, Next.js, TypeScript, and distributed backend services
-- Handle end-to-end feature delivery from implementation and testing to deployment
-- Focus on maintainability, scalability, and production-grade engineering practices
+- Designing scalable AI systems and experimentation workflows
 
-### Tech Stack
-
-Python · FastAPI · Node.js · React · Next.js · TypeScript · REST APIs
+- Collaborating on research involving multimodal learning and foundation models
 
 ---
 
-# 💼 Previous Experience
+# 💼 Industry Experience
 
-## Healthy Enough — Front End Intern
+## Software Developer Intern — PGAGI
 
-### May 2025 – August 2025
+**September 2025 – May 2026**
 
-Worked on frontend systems, deployment workflows, and application performance optimization for production web applications.
+Worked across consulting projects and the Toingg AI platform, building production-grade backend systems, AI-powered workflows, and scalable full-stack applications.
 
-### Responsibilities
+### Highlights
 
-- Refactored React components with focus on modularity and maintainability
-- Improved frontend performance using lazy loading and optimized rendering
-- Contributed to CI/CD workflows and deployment automation
-- Worked on monitoring and optimization workflows improving responsiveness and reliability
+- Built scalable backend services using Python, FastAPI, Node.js, and Express
+- Developed AI-powered workflows and semantic retrieval systems
+- Delivered production features using React, Next.js, and TypeScript
+- Improved application performance and production reliability
+- Collaborated on AI-integrated enterprise software and backend services
 
-### Tech Stack
+**Tech Stack**
 
-React · Tailwind CSS · CI/CD · Performance Optimization
-
----
-
-# ⭐ Featured Projects
+Python • FastAPI • Node.js • React • Next.js • TypeScript • PostgreSQL
 
 ---
 
-## 🔹 Plagiarism Similarity Detection
+## Front-End Intern — Healthy Enough
 
-### Live Demo
+**May 2025 – August 2025**
+
+Contributed to production web applications by improving frontend architecture, deployment workflows, and application performance.
+
+### Highlights
+
+- Optimized frontend performance using lazy loading and rendering improvements
+- Built reusable React components with Tailwind CSS
+- Contributed to CI/CD automation and deployment workflows
+- Improved maintainability, responsiveness, and reliability
+
+**Tech Stack**
+
+React • Tailwind CSS • CI/CD • Performance Optimization
+
+---
+
+# 🚀 Featured Projects
+
+---
+
+## 🚀 InfraCore — AI Infrastructure Engine
+
+Production-grade AI infrastructure for building modern retrieval, inference, evaluation, and multimodal AI systems.
+
+**🔗 GitHub**
+https://github.com/Darwingamer01/InfraCore-Deep-AI-Infrastructure-Engine
+
+### Highlights
+
+- Hybrid Retrieval (Dense + BM25 + RRF)
+- Multi-Vector Database Support
+- RAG Pipelines
+- ReAct AI Agents
+- Inference Routing
+- Evaluation Framework
+- Vector Database Benchmarking
+- Observability with Prometheus
+- Multimodal Retrieval using CLIP & BLIP
+
+**Tech Stack**
+
+Python • FastAPI • Qdrant • pgvector • Weaviate • Docker • Ollama • vLLM • Prometheus
+
+---
+
+## 🧠 Plagiarism Similarity Detection
+
+AI-powered plagiarism detection platform using semantic embeddings and vector search.
+
+**🌐 Live Demo**
 https://www.plagiarism-detector.in/
 
-### GitHub
+**🔗 GitHub**
 https://github.com/Darwingamer01/Plagiarism-Similarity-Detection-
 
-An NLP driven semantic retrieval system using Sentence Transformers, FAISS, and vector similarity search to detect contextual plagiarism across large documents.
+### Highlights
 
-### Focus Areas
-
-- NLP
+- Sentence Transformers
+- FAISS Vector Search
 - Semantic Retrieval
-- Vector Search
-- Transformers
+- DistilBERT
+- KeyBERT
+- DistilBART
+- FastAPI Backend
+- Docker Deployment
 
-### Key Implementations
+**Tech Stack**
 
-- Designed complete pipeline:
-  text extraction → chunking → embeddings → FAISS vector retrieval
-- Used Sentence Transformers (all-MiniLM-L6-v2) for semantic representation
-- Implemented weighted cosine similarity scoring to reduce false positives
-- Added contextual NLP analysis using:
-  - DistilBERT
-  - KeyBERT
-  - DistilBART
-- Built scalable backend services using FastAPI and Node.js
-- Containerized and deployed using Docker
-
-### Tech Stack
-
-React · TypeScript · Python · FastAPI · FAISS · Docker · PostgreSQL
+React • TypeScript • Python • FastAPI • FAISS • Docker • PostgreSQL • Redis
 
 ---
 
-## 🔹 IntelAI
+## 🤖 IntelAI
 
-### GitHub
+Multimodal AI assistant powered by Gemini for conversational AI and image understanding.
+
+**🔗 GitHub**
 https://github.com/Darwingamer01/intelai
 
-LLM integrated multimodal AI platform using Gemini for conversational workflows, semantic text generation, contextual chat history, and image based AI interactions.
+### Highlights
 
-### Focus Areas
-
-- LLMs
-- Multimodal AI
-- Conversational Systems
 - Gemini API
+- Multimodal Chat
+- Conversational Memory
+- Image Understanding
+- Modern AI Interface
 
-### Key Implementations
+**Tech Stack**
 
-- Integrated Gemini multimodal APIs for text and image workflows
-- Built contextual conversational memory and chat history pipelines
-- Implemented image upload and AI based image understanding workflows
-- Developed responsive AI interfaces with modern UI architecture
-- Built scalable frontend and backend integration workflows
-
-### Tech Stack
-
-Next.js · TypeScript · Gemini API · TailwindCSS · Multimodal AI
+Next.js • TypeScript • Gemini API • TailwindCSS
 
 ---
 
-## 🔹 MeetPro
+## 🎥 MeetPro
 
-### Live Demo
+Real-time video conferencing and collaboration platform.
+
+**🌐 Live Demo**
 https://meetpro-siser-pratap.vercel.app/
 
-### GitHub
+**🔗 GitHub**
 https://github.com/Darwingamer01/meetPro
 
-Distributed real-time communication platform supporting low latency messaging, synchronization workflows, and scalable video collaboration.
+### Highlights
 
-### Focus Areas
+- Video Conferencing
+- WebSockets
+- Authentication
+- Real-Time Messaging
+- Distributed Backend
 
-- Distributed Systems
-- Real-Time Communication
-- Scalability
+**Tech Stack**
 
-### Key Implementations
-
-- Real-time messaging and synchronization using WebSockets
-- Video conferencing and collaboration workflows
-- Event-driven backend architecture
-- Concurrent communication handling with scalable session management
-
-### Tech Stack
-
-Next.js · Node.js · Express · Socket.io · Docker
+Next.js • Node.js • Express • Socket.io • Docker
 
 ---
 
-## 🔹 Personalized Content Dashboard
+## 📊 Personalized Content Dashboard
 
-### Live Demo
+Analytics dashboard for personalized content management.
+
+**🌐 Live Demo**
 https://personalized-content-dashboard-2st6oax61.vercel.app/
 
-### GitHub
+**🔗 GitHub**
 https://github.com/Darwingamer01/personalized-content-dashboard
 
-Personalized analytics and content management platform focused on structured content workflows and user centric data organization.
+**Tech Stack**
 
-### Focus Areas
-
-- Analytics
-- Content Management
-- Frontend Systems
-
-### Tech Stack
-
-React · JavaScript · HTML · CSS
+React • JavaScript • HTML • CSS
 
 ---
 
-## 🔹 Libro — Personal Library Reimagined
+## 📚 Libro — Personal Library Reimagined
 
-### GitHub
+Book management platform with authentication and scalable backend architecture.
+
+**🔗 GitHub**
 https://github.com/Darwingamer01/libro-book-management-
 
-Full-stack book management platform with authentication, structured data handling, and scalable backend workflows.
-
 ---
 
-## 🔹 Restaurant MERN
+## 🍽️ Restaurant Management System
 
-### GitHub
+Full-stack restaurant management application.
+
+**🔗 GitHub**
 https://github.com/Darwingamer01/Restaurant-MERN
 
-Full-stack MERN application supporting menus, reservations, ordering systems, and operational workflows.
-
 ---
 
-## 🔹 Cafe Management System
+## ☕ Cafe Management System
 
-### GitHub
+Java-based management system using JSP, Servlets, JDBC, and MySQL.
+
+**🔗 GitHub**
 https://github.com/Darwingamer01/Cafe-Management-System
-
-Java-based management system using JSP, Servlets, JDBC, and MySQL for order and inventory workflows.
-
 ---
 
-# 🛠️ Tech & Tools
-
-## Languages
-
-Python · C · C++ · JavaScript · TypeScript · SQL · Bash
-
----
-
-## Frameworks & Libraries
-
-React · Next.js · Node.js · Express · FastAPI · TailwindCSS · Vite
-
----
-
-## AI / ML
-
-FAISS · Sentence Transformers · Semantic Retrieval · Vector Search · NLP · Hugging Face Transformers · LLM Workflows
-
----
-
-## Databases & Systems
-
-PostgreSQL · MongoDB · Redis · REST APIs · WebSockets · Socket.io
-
----
-
-## DevOps / Infrastructure
-
-Docker · Git · GitHub Actions · CI/CD · Linux · Vercel
-
----
-
-## Testing & Engineering Practices
-
-Jest · Cypress · Unit Testing · Integration Testing · Agile · Model Evaluation
-
----
-
-# 📚 Research Interests
-
-- Natural Language Processing
-- Large Language Models
-- Multimodal AI
-- Semantic Retrieval Systems
-- Computer Vision
-- Distributed AI Systems
-
----
-
-# 📈 LeetCode Stats
+# GitHub Stats
 
 <div align="center">
 
-<a href="https://leetcode.com/u/choudhary_2611/" target="_blank">
-<img src="https://leetcard.jacoblin.cool/choudhary_2611?theme=dark&font=baloo&ext=heatmap" />
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Darwingamer01&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Darwingamer01&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/choudhary_2611/">
+
+<img src="https://leetcard.jacoblin.cool/choudhary_2611?theme=dark&font=baloo&ext=heatmap"/>
+
 </a>
 
 </div>
 
 ---
 
-# 🎓 Education
+# Connect
 
-## KIET Group of Institutions, Ghaziabad
+<div align="center">
 
-### B.Tech in Information Technology  
-2022 – 2026
+🌐 **Portfolio**  
+https://www.utkarsh-choudhary.com
 
-Current CGPA: 7.5
+💼 **LinkedIn**  
+https://www.linkedin.com/in/utkarsh-choudhary-999965289/
 
-Interests in AI systems, NLP, semantic retrieval, and scalable backend architectures alongside active participation in technical and community initiatives.
+📧 **Email**  
+utkarsh11980@gmail.com
 
----
-
-## Delhi Public School, Ghaziabad
-
-### Class XII  
-2021
-
-Science (PCM) with Computer Science
-
-Score: 90.2%
-
-Built strong foundations in analytical thinking, mathematics, and problem solving.
-
----
-
-## Delhi Public School, Ghaziabad
-
-### Class X  
-2019
-
-Score: 90.1%
-
-Actively participated in leadership and community initiatives as Vice President of Swachhgrah.
-
----
-
-# 📄 Resume
-
-[https://www.utkarsh-choudhary.com/resume.pdf](https://drive.google.com/file/d/1gJyIe4TrMntK-bP6pgVpZyACKBOSbktu/view?usp=sharing)
-
----
-
-# 📫 Connect With Me
-
-- GitHub  
-  https://github.com/Darwingamer01
-
-- LinkedIn  
-  https://www.linkedin.com/in/utkarsh-choudhary-999965289/
-
-- Portfolio  
-  https://www.utkarsh-choudhary.com/
-
-- LeetCode  
-  https://leetcode.com/u/choudhary_2611/
-
-- Email  
-  utkarsh11980@gmail.com
-
----
-
-# 🎯 Open To
-
-- AI/ML Engineering Roles
-- Research Engineering Internships
-- NLP & LLM Systems Work
-- Backend & Distributed Systems Engineering
-- Applied AI Research Opportunities
+</div>
 
 ---
 
 <div align="center">
 
-### Thanks for visiting 👨‍💻
+### Research • Engineering • Open Source
 
-Building intelligent systems one iteration at a time.
+*"Building intelligent systems that bridge research and real-world applications."*
 
 </div>
