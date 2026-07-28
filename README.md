@@ -318,20 +318,6 @@ https://github.com/Darwingamer01/Cafe-Management-System
 
 ---
 
-# LeetCode
-
-<div align="center">
-
-<a href="https://leetcode.com/u/choudhary_2611/">
-
-<img src="https://leetcard.jacoblin.cool/choudhary_2611?theme=dark&font=baloo&ext=heatmap"/>
-
-</a>
-
-</div>
-
----
-
 # Connect
 
 <div align="center">
