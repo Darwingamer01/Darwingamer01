@@ -313,6 +313,9 @@ https://github.com/Darwingamer01/Cafe-Management-System
 
 <div align="center">
 
+📄 **Resume** 
+[https://www.utkarsh-choudhary.com/resume.pdf](https://drive.google.com/file/d/1rlys7wYYYH1vXRDGx6oPpo9aFk7rObcY/view?usp=sharing)
+
 🌐 **Portfolio**  
 https://www.utkarsh-choudhary.com
 
@@ -321,9 +324,6 @@ https://www.linkedin.com/in/utkarsh-choudhary-999965289/
 
 📧 **Email**  
 utkarsh11980@gmail.com
-
-📄 **Resume** /n
-[https://www.utkarsh-choudhary.com/resume.pdf](https://drive.google.com/file/d/1rlys7wYYYH1vXRDGx6oPpo9aFk7rObcY/view?usp=sharing)
 
 </div>
 
