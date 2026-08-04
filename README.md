@@ -313,17 +313,15 @@ https://github.com/Darwingamer01/Cafe-Management-System
 
 <div align="center">
 
-📄 **Resume** 
-https://drive.google.com/file/d/1rlys7wYYYH1vXRDGx6oPpo9aFk7rObcY/view?usp=sharing
-
 🌐 **Portfolio**  
 https://www.utkarsh-choudhary.com
 
 💼 **LinkedIn**  
 https://www.linkedin.com/in/utkarsh-choudhary-999965289/
+ 
+[Mail✉️](utkarsh11980@gmail.com)
 
-✉️ **Email** 
-utkarsh11980@gmail.com
+[Resume📄](https://drive.google.com/file/d/1rlys7wYYYH1vXRDGx6oPpo9aFk7rObcY/view?usp=sharing)
 
 </div>
 
