@@ -1,10 +1,11 @@
+
 <div align="center">
 
 # Hi, I'm Utkarsh Choudhary 👋
 
-### Research Fellow @ CVIT, IIIT Hyderabad
+### Research Fellow at CVIT, IIIT Hyderabad
 
-### Computer Vision • Multimodal AI • LLMs • VLMs
+**Computer Vision · Vision-Language Models · Multimodal AI · LLMs**
 
 <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="700"/>
 
@@ -22,35 +23,25 @@
 
 ---
 
-## Profile Summary
+## About
+
+I'm a Research Fellow at **CVIT, IIIT Hyderabad**, working under **Prof. C. V. Jawahar**.
+
+My current work is in Computer Vision and Vision-Language Models. I work on visual question answering, evaluate different models, fine-tune them for specific tasks, and study how reliably they understand images and videos. I also work with road-scene data, combining visual information with sources such as GPS and motion sensors.
+
+Before joining CVIT, I was a Software Developer Intern at **PGAGI**, where I worked on web applications, backend services, and AI-based search features. I also worked as a Front-End Intern at **Healthy Enough**.
+
+Outside research, I build projects around AI infrastructure, information retrieval, and software development.
+
+---
+
+## What I Work With
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Darwingamer01&theme=tokyonight"/>
-
-</div>
-
----
-
-# About
-
-I'm a Research Fellow at **CVIT, IIIT Hyderabad**, working on **Computer Vision, Vision-Language Models (VLMs), Large Language Models (LLMs), Multimodal AI, and AI Systems**.
-
-My work combines AI research with software engineering, focusing on scalable machine learning systems, AI infrastructure, Retrieval-Augmented Generation (RAG), semantic retrieval, and production-ready intelligent applications.
-
-Previously, I worked as a Software Developer Intern at **PGAGI**, building AI-powered products, and as a Front-End Intern at **Healthy Enough**, improving production web applications.
-
----
-
-# Tech Stack
-
-<p align="center">
-
 <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nextjs,nodejs,fastapi,docker,postgres,mongodb,redis,git,github,linux"/>
 
-</p>
-
-<p align="center">
+<br/><br/>
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
@@ -60,248 +51,147 @@ Previously, I worked as a Software Developer Intern at **PGAGI**, building AI-po
 <img src="https://img.shields.io/badge/vLLM-111111?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge"/>
 
-</p>
+</div>
 
 ---
 
-# Current Focus
+## Current Research
 
-- 🔬 Computer Vision
-- 🧠 Vision-Language Models (VLMs)
-- 🤖 Large Language Models (LLMs)
-- 🖼️ Multimodal AI
-- 📚 Deep Learning
-- ⚡ AI Systems
-- 🚀 AI Infrastructure
-- 🔍 Retrieval-Augmented Generation (RAG)
-- 📊 Information Retrieval & Semantic Search
+At CVIT, I work on evaluating and adapting vision-language models for visual question answering, with a focus on road-scene understanding.
+
+Some of the work I've been involved in:
+
+- Tested four vision-language models across open-ended, multiple-choice, multi-hop, and hybrid question-answering formats.
+- Worked with six datasets containing more than 7,000 images.
+- Validated 18,263 question-answer pairs across 3,984 frames using model-based checks and human review.
+- Built a 985-node knowledge graph and connected it to a retrieval system. In pilot tests, this reduced the measured hallucination rate from 81.4% to 15%.
+- Evaluated four VLMs and fine-tuned three using QLoRA. On a test set of 379 frames, accuracy improved from 75% to 93%, while the measured hallucination rate dropped from 28% to 8%.
+- Worked on a pipeline that combines video, GPS, motion sensor data, and estimated scene depth to study road conditions and potential collision risks.
+- Built a web dashboard using React, Fastify, and Leaflet to review videos and question-answering results.
+
+**Areas of interest:** Computer Vision, Deep Learning, Vision-Language Models, Visual Question Answering, Multimodal Learning, LLMs, and Information Retrieval.
 
 ---
 
-# Research Experience
+## Experience
 
-## Research Fellow — CVIT, IIIT Hyderabad
-
+### Research Fellow | CVIT, IIIT Hyderabad
 **June 2026 – Present**
 
-Working under **Prof. C. V. Jawahar** on research in Computer Vision, Multimodal AI, and AI Systems.
+Working under Prof. C. V. Jawahar on Computer Vision and Vision-Language Models.
 
-### Research Areas
+- Building and evaluating visual question-answering pipelines.
+- Testing and fine-tuning vision-language models on road-scene datasets.
+- Working with image and video datasets, question-answer pairs, and model evaluation.
+- Exploring ways to use external knowledge to improve the reliability of model responses.
+- Working with video, GPS, and motion sensor data for road-scene analysis.
 
-- Computer Vision
-
-- Deep Learning
-
-- Vision-Language Models
-
-- Large Language Models
-
-- Multimodal Learning
-
-- AI Systems
-
-### Current Work
-
-- Developing and evaluating deep learning models for real-world AI applications
-
-- Building research pipelines for multimodal learning and RAG systems
-
-- Benchmarking and evaluating LLMs and VLMs
-
-- Designing scalable AI systems and experimentation workflows
-
-- Collaborating on research involving multimodal learning and foundation models
-
----
-
-# 💼 Industry Experience
-
-## Software Developer Intern — PGAGI
-
+### Software Developer Intern | PGAGI
 **September 2025 – May 2026**
 
-Worked across consulting projects and the Toingg AI platform, building production-grade backend systems, AI-powered workflows, and scalable full-stack applications.
+Worked on client projects and the Toingg platform.
 
-### Highlights
+- Built web application features using React, Next.js, TypeScript, and Python.
+- Developed backend services and APIs using FastAPI, Node.js, and Express.
+- Worked on document search and retrieval features for AI-based applications.
+- Reduced Largest Contentful Paint from 7.8 seconds to 1.2 seconds and improved the Lighthouse score from 74 to 96.
+- Worked on backend improvements, deployment automation, and code reviews.
 
-- Built scalable backend services using Python, FastAPI, Node.js, and Express
-- Developed AI-powered workflows and semantic retrieval systems
-- Delivered production features using React, Next.js, and TypeScript
-- Improved application performance and production reliability
-- Collaborated on AI-integrated enterprise software and backend services
+**Technologies:** Python, FastAPI, Node.js, React, Next.js, TypeScript, PostgreSQL.
 
-**Tech Stack**
-
-Python • FastAPI • Node.js • React • Next.js • TypeScript • PostgreSQL
-
----
-
-## Front-End Intern — Healthy Enough
-
+### Front-End Intern | Healthy Enough
 **May 2025 – August 2025**
 
-Contributed to production web applications by improving frontend architecture, deployment workflows, and application performance.
+- Improved existing React components and website performance.
+- Used lazy loading and other frontend improvements to raise the Lighthouse score from 72 to 96.
+- Worked on responsive layouts, deployment automation, and monitoring.
 
-### Highlights
-
-- Optimized frontend performance using lazy loading and rendering improvements
-- Built reusable React components with Tailwind CSS
-- Contributed to CI/CD automation and deployment workflows
-- Improved maintainability, responsiveness, and reliability
-
-**Tech Stack**
-
-React • Tailwind CSS • CI/CD • Performance Optimization
+**Technologies:** React, JavaScript, Tailwind CSS, CI/CD.
 
 ---
 
-# 🚀 Featured Projects
+## Featured Projects
+
+### InfraCore | AI Infrastructure Engine
+
+A project exploring the components behind retrieval, model inference, evaluation, and multimodal AI applications.
+
+**[GitHub Repository](https://github.com/Darwingamer01/InfraCore-Deep-AI-Infrastructure-Engine)**
+
+- Hybrid search using dense retrieval, BM25, and Reciprocal Rank Fusion.
+- Support for Qdrant, pgvector, and Weaviate.
+- RAG pipelines and ReAct-based agents.
+- Model inference using Ollama and vLLM.
+- Multimodal retrieval using CLIP and BLIP.
+- Monitoring with Prometheus.
+- Automated tests with Pytest.
+
+**Benchmarking:** Tested Qdrant retrieval on 100,000 synthetic vectors. Recall@10 increased from 19.8% to 99.6% by changing the search configuration, with a corresponding reduction in queries per second.
+
+**Technologies:** Python, FastAPI, Qdrant, pgvector, Weaviate, Docker, Ollama, vLLM, Prometheus.
 
 ---
 
-## 🚀 InfraCore — AI Infrastructure Engine
+### Plagiarism Similarity Detection
 
-Production-grade AI infrastructure for building modern retrieval, inference, evaluation, and multimodal AI systems.
+A plagiarism detection application that uses text embeddings and vector search to find similar content, including paraphrased text.
 
-**🔗 GitHub**
-https://github.com/Darwingamer01/InfraCore-Deep-AI-Infrastructure-Engine
+**[Live Demo](https://www.plagiarism-detector.in/) · [GitHub Repository](https://github.com/Darwingamer01/Plagiarism-Similarity-Detection-)**
 
-### Highlights
+- Text similarity using Sentence Transformers.
+- FAISS for vector search.
+- DistilBERT, KeyBERT, and DistilBART for text processing.
+- FastAPI backend with a React and TypeScript frontend.
+- Tested on a small document set, with 99.2% accuracy on verbatim matches and 87.4% on paraphrased matches.
 
-- Hybrid Retrieval (Dense + BM25 + RRF)
-- Multi-Vector Database Support
-- RAG Pipelines
-- ReAct AI Agents
-- Inference Routing
-- Evaluation Framework
-- Vector Database Benchmarking
-- Observability with Prometheus
-- Multimodal Retrieval using CLIP & BLIP
-
-**Tech Stack**
-
-Python • FastAPI • Qdrant • pgvector • Weaviate • Docker • Ollama • vLLM • Prometheus
+**Technologies:** React, TypeScript, Python, FastAPI, FAISS, PostgreSQL, Redis, Docker.
 
 ---
 
-## 🧠 Plagiarism Similarity Detection
+### IntelAI | Multimodal AI Assistant
 
-AI-powered plagiarism detection platform using semantic embeddings and vector search.
+A conversational assistant built using the Gemini API, with support for text and image inputs.
 
-**🌐 Live Demo**
-https://www.plagiarism-detector.in/
+**[GitHub Repository](https://github.com/Darwingamer01/intelai)**
 
-**🔗 GitHub**
-https://github.com/Darwingamer01/Plagiarism-Similarity-Detection-
+- Text and image-based conversations.
+- Gemini API integration.
+- Conversational memory.
+- Chat interface built with Next.js.
 
-### Highlights
-
-- Sentence Transformers
-- FAISS Vector Search
-- Semantic Retrieval
-- DistilBERT
-- KeyBERT
-- DistilBART
-- FastAPI Backend
-- Docker Deployment
-
-**Tech Stack**
-
-React • TypeScript • Python • FastAPI • FAISS • Docker • PostgreSQL • Redis
+**Technologies:** Next.js, TypeScript, Gemini API, Tailwind CSS.
 
 ---
 
-## 🤖 IntelAI
+### MeetPro | Video Conferencing
 
-Multimodal AI assistant powered by Gemini for conversational AI and image understanding.
+A video conferencing and collaboration application with real-time messaging.
 
-**🔗 GitHub**
-https://github.com/Darwingamer01/intelai
+**[Live Demo](https://meetpro-siser-pratap.vercel.app/) · [GitHub Repository](https://github.com/Darwingamer01/meetPro)**
 
-### Highlights
+- Video conferencing and real-time communication.
+- WebSocket-based messaging.
+- User authentication.
+- Backend built with Node.js and Express.
 
-- Gemini API
-- Multimodal Chat
-- Conversational Memory
-- Image Understanding
-- Modern AI Interface
-
-**Tech Stack**
-
-Next.js • TypeScript • Gemini API • TailwindCSS
+**Technologies:** Next.js, Node.js, Express, Socket.IO, Docker.
 
 ---
 
-## 🎥 MeetPro
+### Other Projects
 
-Real-time video conferencing and collaboration platform.
-
-**🌐 Live Demo**
-https://meetpro-siser-pratap.vercel.app/
-
-**🔗 GitHub**
-https://github.com/Darwingamer01/meetPro
-
-### Highlights
-
-- Video Conferencing
-- WebSockets
-- Authentication
-- Real-Time Messaging
-- Distributed Backend
-
-**Tech Stack**
-
-Next.js • Node.js • Express • Socket.io • Docker
+- **[Personalized Content Dashboard](https://github.com/Darwingamer01/personalized-content-dashboard)** · [Live Demo](https://personalized-content-dashboard-2st6oax61.vercel.app/)
+- **[Libro – Book Management System](https://github.com/Darwingamer01/libro-book-management-)**
+- **[Restaurant Management System](https://github.com/Darwingamer01/Restaurant-MERN)**
+- **[Cafe Management System](https://github.com/Darwingamer01/Cafe-Management-System)**
 
 ---
 
-## 📊 Personalized Content Dashboard
-
-Analytics dashboard for personalized content management.
-
-**🌐 Live Demo**
-https://personalized-content-dashboard-2st6oax61.vercel.app/
-
-**🔗 GitHub**
-https://github.com/Darwingamer01/personalized-content-dashboard
-
-**Tech Stack**
-
-React • JavaScript • HTML • CSS
-
----
-
-## 📚 Libro — Personal Library Reimagined
-
-Book management platform with authentication and scalable backend architecture.
-
-**🔗 GitHub**
-https://github.com/Darwingamer01/libro-book-management-
-
----
-
-## 🍽️ Restaurant Management System
-
-Full-stack restaurant management application.
-
-**🔗 GitHub**
-https://github.com/Darwingamer01/Restaurant-MERN
-
----
-
-## ☕ Cafe Management System
-
-Java-based management system using JSP, Servlets, JDBC, and MySQL.
-
-**🔗 GitHub**
-https://github.com/Darwingamer01/Cafe-Management-System
-
----
-
-# Contribution Activity
+## GitHub Activity
 
 <div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Darwingamer01&theme=tokyonight"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Darwingamer01&theme=tokyo-night&hide_border=true"/>
 
@@ -309,19 +199,15 @@ https://github.com/Darwingamer01/Cafe-Management-System
 
 ---
 
-# Connect
+## Connect
 
 <div align="center">
 
-🌐 **Portfolio**  
-https://www.utkarsh-choudhary.com
-
-💼 **LinkedIn**  
-https://www.linkedin.com/in/utkarsh-choudhary-999965289/
- 
-[Mail✉️](utkarsh11980@gmail.com)
-
-[Resume📄](https://drive.google.com/file/d/1rlys7wYYYH1vXRDGx6oPpo9aFk7rObcY/view?usp=sharing)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.utkarsh-choudhary.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-choudhary-999965289/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Darwingamer01)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:utkarsh11980@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1rlys7wYYYH1vXRDGx6oPpo9aFk7rObcY/view?usp=sharing)
 
 </div>
 
@@ -329,8 +215,6 @@ https://www.linkedin.com/in/utkarsh-choudhary-999965289/
 
 <div align="center">
 
-### Research • Engineering • Open Source
-
-*"Building intelligent systems that bridge research and real-world applications."*
+**Research · Engineering · Open Source**
 
 </div>
